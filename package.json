@@ -1,0 +1,27 @@
+{
+  "name": "Ticket-Bot",
+  "version": "1.0.0",
+  "description": "Make by xDTaraZ : https://discord.gg/FEZZNqgUYx",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bot.js",
+    "deploy": "node deploy.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "ticket",
+    "support",
+    "discord.js"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=16.11.0"
+  }
+}
